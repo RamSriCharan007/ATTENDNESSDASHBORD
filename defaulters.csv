@@ -1,6 +1,6 @@
 studentId,name,attendancePct,totalMarks,riskFlag
-S007,Karan Malhotra,50.00,120,AT-RISK
 S009,Akash Yadav,66.67,195,AT-RISK
-S002,Ananya Patel,60.00,145,AT-RISK
-S005,Vikram Reddy,73.33,215,AT-RISK
 S004,Priya Singh,40.00,95,AT-RISK
+S002,Ananya Patel,60.00,145,AT-RISK
+S007,Karan Malhotra,50.00,120,AT-RISK
+S005,Vikram Reddy,73.33,215,AT-RISK
